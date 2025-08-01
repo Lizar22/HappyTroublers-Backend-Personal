@@ -34,3 +34,6 @@ build/
 
 ### Enviroment ###
 .env
+
+### Data Initializer ###
+**/resources/data.sql
